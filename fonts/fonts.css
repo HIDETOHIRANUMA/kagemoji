@@ -1,0 +1,7 @@
+@font-face { font-family: 'Cormorant Garamond'; font-style: normal; font-weight: 600; font-display: swap; src: url(./CormorantGaramond-normal-600.woff2) format('woff2'); }
+@font-face { font-family: 'Cormorant Garamond'; font-style: italic; font-weight: 600; font-display: swap; src: url(./CormorantGaramond-italic-600.woff2) format('woff2'); }
+@font-face { font-family: 'Inter Variable'; font-style: normal; font-weight: 400 700; font-display: swap; src: url(./InterVariable-normal-400_700.woff2) format('woff2'); }
+@font-face { font-family: 'Shippori Mincho B1'; font-style: normal; font-weight: 700; font-display: swap; src: url(./ShipporiMinchoB1-normal-700.woff2) format('woff2'); }
+@font-face { font-family: 'Shippori Mincho B1'; font-style: normal; font-weight: 800; font-display: swap; src: url(./ShipporiMinchoB1-normal-800.woff2) format('woff2'); }
+@font-face { font-family: 'Noto Serif SC'; font-style: normal; font-weight: 700; font-display: swap; src: url(./NotoSerifSC-normal-700.woff2) format('woff2'); }
+@font-face { font-family: 'Noto Serif SC'; font-style: normal; font-weight: 900; font-display: swap; src: url(./NotoSerifSC-normal-900.woff2) format('woff2'); }

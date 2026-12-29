@@ -1,0 +1,53 @@
+{
+ "tree": {
+  "file": "tree.glb",
+  "height": 0.66,
+  "color": "#6b4a30",
+  "rough": 0.85
+ },
+ "fish": {
+  "file": "fish.glb",
+  "length": 0.44,
+  "color": "#c2773e",
+  "rough": 0.5,
+  "metal": 0.1
+ },
+ "horse": {
+  "file": "horse.glb",
+  "height": 0.47,
+  "color": "#8c6b3e",
+  "rough": 0.42,
+  "metal": 0.65
+ },
+ "person": {
+  "file": "person.glb",
+  "height": 0.49,
+  "color": "#b3865a",
+  "rough": 0.75
+ },
+ "walker": {
+  "file": "person.glb",
+  "height": 0.49,
+  "color": "#b3865a",
+  "rough": 0.75
+ },
+ "acrobat": {
+  "file": "person.glb",
+  "rz": 180,
+  "height": 0.49,
+  "color": "#a4573a",
+  "rough": 0.7
+ },
+ "bones": {
+  "file": "bones.glb",
+  "length": 0.6,
+  "color": "#e8dcc4",
+  "rough": 0.62
+ },
+ "elephant": {
+  "file": "elephant.glb",
+  "like": "bones",
+  "color": "#8a7a6a",
+  "rough": 0.85
+ }
+}
