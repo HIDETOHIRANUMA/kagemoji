@@ -275,6 +275,7 @@ body.intro #hud { opacity:0; }
 #hint.still .m::before, #hint.still .m::after { display:none; }
 @media (orientation: portrait) { #own-bar { bottom:19vh; } #hint.still { bottom:9.6vh; } #own-ways { right:0; left:0; justify-content:center; bottom:3vh; } #own-pic { bottom:4.5vh; } #intro.live #intro-title { padding-bottom:10.5vh; } #own .drop { padding:4vh 1.2em; } #own-link { left:50%; right:auto; transform:translateX(-50%); bottom:2.2vh; } }
 @media (max-width: 340px) { #btns { gap:.35em; } #btns button, #btns .langs button { font-size:10px; padding:.8em .85em; white-space:nowrap; letter-spacing:.02em; } }
+body.over #own-link, body.over #ending #end-own { border-color:var(--red) !important; color:var(--red) !important; }
 /* the same in small windows: the panel and the kept picture stand alone; cards, help line and buttons keep off each other */
 body:has(#own.show) #hud, body:has(#own-keep.show) #hud { opacity:0; }
 @media (orientation: portrait) and (max-height: 700px) { #own-bar { bottom:17.5vh; } #hint.still .e { display:none; } }
