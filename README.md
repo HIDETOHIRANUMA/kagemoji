@@ -13,4 +13,6 @@ More than 3,000 years ago, scribes carved the earliest Chinese writing we know i
 - **Tap a figure** to hold it, **Tab** for the next figure, **H** for a hint, **Enter** to go on
 - Eleven short puzzles, about 5 to 8 minutes
 
+**Bring something of your own.** On the title page, or after the ending, drop any 3D model (.glb) on the page: the lamp looks at it from every side and names three old words that are hidden in its shadow. Pick one and find it. The model stays on your device.
+
 Photographs, sounds, fonts and code libraries made by others are listed with their licences in [licenses.txt](licenses.txt). All other rights reserved.
